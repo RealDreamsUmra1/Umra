@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="uz"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1f46a8">
+<title>Real Dreams Umra</title>
+<meta name="claude:search" content="Real Dreams Umra: Uzbek-language mobile app for an Umrah pilgrimage: a 14-day Madinah and Makkah plan, a step guide, a tawaf, sa'y and tasbih counter, places with map links and a packing checklist.">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f2f5f3;--card:#fff;--ink:#14231f;--mut:#5d6f69;--g:#1f46a8;--a:#1f46a8;--gold:#d4ad55;--line:#dce5e1;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#0e1714;--card:#17231f;--ink:#e8f0ed;--mut:#9bada7;--a:#8facff;--line:#2a3a35}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0e1714;--card:#17231f;--ink:#e8f0ed;--mut:#9bada7;--a:#8facff;--line:#2a3a35}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.55 Manrope,system-ui,sans-serif}
+main,header,nav{max-width:480px;margin:auto}
+header{display:flex;align-items:center;gap:10px;padding:14px 16px}
+header b{flex:1;font-size:18px;font-weight:800}
+.logo{width:48px;height:48px;border-radius:12px;background:#fff;object-fit:contain;padding:2px}
+.call{width:44px;height:44px;border-radius:50%;background:var(--g);display:grid;place-items:center;text-decoration:none}
+main{padding:0 16px calc(90px + env(safe-area-inset-bottom,0px))}
+.hero{background:#14181a;color:#fff;border-radius:20px;overflow:hidden}
+.hero i{display:block;height:14px;margin-top:26px;background:repeating-linear-gradient(90deg,var(--gold) 0 14px,#8c6f2c 14px 18px)}
+.hero div{padding:16px 20px 20px}
+h1{font-size:27px;line-height:1.2;margin:0 0 4px}h2{font-size:21px;margin:22px 0 10px}
+.btn,input{font:600 15px Manrope,sans-serif;border-radius:12px;min-height:46px;padding:10px 16px}
+.btn{border:0;background:var(--gold);color:#17130a;cursor:pointer;width:100%;margin-top:12px}
+input{width:100%;margin-top:12px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.quick{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:14px}
+.quick a,.box,details,label{background:var(--card);border:1px solid var(--line);border-radius:14px}
+.quick a{padding:12px 2px;text-align:center;text-decoration:none;color:var(--ink);font-size:12px;font-weight:600}
+.quick span{display:block;font-size:24px}
+details,.box,label{padding:12px 14px;margin-bottom:8px}
+summary{font-weight:800;cursor:pointer}small,p{color:var(--mut)}p{margin:6px 0}
+label{display:flex;gap:10px;align-items:center}input[type=checkbox]{width:22px;min-height:22px;margin:0;accent-color:var(--g);flex:none}
+a{color:var(--a)}
+.tabs{display:flex;gap:6px}.tabs button{flex:1;min-height:42px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 14px Manrope,sans-serif}
+.tabs button.on{background:var(--g);color:#fff}
+#tap{display:block;width:220px;height:220px;margin:22px auto 8px;border-radius:50%;border:10px solid var(--gold);background:var(--g);color:#fff;font:800 64px Manrope,sans-serif;cursor:pointer;touch-action:manipulation}
+.c{text-align:center}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px)}
+nav a{flex:1;text-align:center;padding:8px 0;font-size:11px;text-decoration:none;color:var(--mut);font-weight:600}
+nav a span{display:block;font-size:20px}nav a.on{color:var(--a)}
+section{display:none}section.on{display:block}
+</style><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-192.png">
+</head><body>
+<header><img class="logo" src="data:image/jpeg;base64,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" alt="Real Dreams Umra logotipi"><b>Real Dreams Umra</b><a class="call" href="tel:+998934952121" aria-label="Qo‘ng‘iroq qilish">📞</a></header>
+<main>
+<section id="asosiy">
+<div class="hero"><i></i><div><h1>14 kunlik safar</h1>Umra ziyorati (Madina • Makka)
+<button class="btn" id="pick">Safar sanasini tanlash</button>
+<input type="date" id="date" hidden aria-label="Safar sanasi"><div id="chosen"></div></div></div>
+<div class="quick"><a href="#qollanma"><span>📖</span>Qo‘llanma</a><a href="#hisob"><span>📿</span>Hisoblagich</a><a href="#xarita"><span>🗺️</span>Xarita</a><a href="#royxat"><span>🎒</span>Ro‘yxat</a></div>
+<h2>Safar rejasi</h2><div id="short"></div><a href="#reja">14 kunning hammasini ko‘rish</a>
+</section>
+<section id="reja"><h2>Safar rejasi</h2><p>Namunaviy reja. Aniq vaqtlarni guruh rahbaridan so‘rang.</p><div id="plan"></div></section>
+<section id="qollanma"><h2>Umra qo‘llanmasi</h2>
+<details open><summary>1. Ehrom</summary><p>Miqotdan oldin g‘usl qiling, ehrom kiying, miqotda umraga niyat qiling. Madinadan kelganlar uchun miqot: Zul-Hulayfa.</p></details>
+<details><summary>2. Talbiya</summary><p>“Labbaykallohumma labbayk, labbayka laa shariyka laka labbayk. Innal hamda van-ne’mata laka val mulk, laa shariyka lak.”</p></details>
+<details><summary>3. Tavof</summary><p>Ka’bani chap tomoningizda tutib, Hajarul asvad to‘g‘risidan boshlab 7 marta aylaning. So‘ng imkon bo‘lsa Maqomi Ibrohim ortida 2 rakat namoz o‘qing.</p></details>
+<details><summary>4. Sa’y</summary><p>Safodan boshlab Marvagacha 7 marta yuring. Borish bir, qaytish yana bir hisoblanadi; Marvada tugaydi.</p></details>
+<details><summary>5. Soch oldirish</summary><p>Erkaklar sochini oldiradi yoki qisqartiradi, ayollar uchidan ozgina kesadi. Shu bilan ehromdan chiqiladi.</p></details>
+<p>Mazhabga oid masalalarni guruh imomidan aniqlang.</p></section>
+<section id="hisob"><h2>Hisoblagich</h2><div class="tabs" id="modes"></div>
+<button id="tap" aria-label="Sanash">0</button><p class="c" id="info" aria-live="polite"></p>
+<div class="tabs"><button id="undo">Bittaga kamaytirish</button><button id="zero">Noldan boshlash</button></div></section>
+<section id="xarita"><h2>Xarita</h2><p>Joyni bosing, Google Xaritada ochiladi.</p><div id="places"></div></section>
+<section id="royxat"><h2>Kerakli narsalar</h2><p id="done"></p><div id="list"></div></section>
+<section id="aloqa"><h2>Aloqa</h2><div class="box"><b>Guruh rahbari va ofis</b><p><a href="tel:+998934952121">+998 93 495 21 21</a></p></div></section>
+</main>
+<nav><a href="#asosiy"><span>🏠</span>Asosiy</a><a href="#reja"><span>📅</span>Safar rejasi</a><a href="#qollanma"><span>📖</span>Qo‘llanma</a><a href="#aloqa"><span>📞</span>Aloqa</a></nav>
+<script>
+const $=id=>document.getElementById(id);
+const load=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}};
+const save=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
+const days=[["Madinaga kelish","Mehmonxonaga joylashish, Masjidi Nabaviy"],["Ravza ziyorati","Payg‘ambarimiz qabrlarini ziyorat qilish (Ravzaga ruxsat Nusuk ilovasida olinadi)"],["Qubo ziyorati","Qubo masjidi, Qiblatayn masjidi"],["Uhud ziyorati","Uhud tog‘i va shahidlar qabristoni"],["Ibodat kuni","Masjidi Nabaviy, dam olish"],["Makkaga yo‘l, umra","Zul-Hulayfada niyat, tavof, sa’y"],["Dam olish","Masjidul Haromda ibodat"],["Makka ziyoratlari","Savr va Nur tog‘lari atrofi"],["Arofat, Mino, Muzdalifa","Avtobusda tanishuv ziyorati"],["Ibodat kuni","Tavof va namozlar"],["Ibodat kuni","Qur’on tilovati, dam olish"],["Erkin kun","Xarid va sovg‘alar"],["Vido tavofi","Yuklarni tayyorlash"],["Qaytish","Jidda aeroporti orqali uyga"]];
+let start=load("start","");
+function render(){
+ const card=(d,i)=>{let t="";if(start){const x=new Date(start+"T00:00");x.setDate(x.getDate()+i);t=" · "+x.getDate()+"."+String(x.getMonth()+1).padStart(2,"0")}
+ return `<details><summary>${i+1}-kun: ${d[0]} <small>${t}</small></summary><p>${d[1]}</p></details>`};
+ $("plan").innerHTML=days.map(card).join("");$("short").innerHTML=days.slice(0,3).map(card).join("");
+ $("date").value=start;$("chosen").textContent=start?"Safar boshlanishi: "+start.split("-").reverse().join("."):"";
+}
+$("pick").onclick=()=>{$("date").hidden=false;$("date").focus();try{$("date").showPicker()}catch(e){}};
+$("date").onchange=e=>{start=e.target.value;save("start",start);render()};
+const modes={Tavof:7,"Sa’y":7,Tasbeh:33};let mode="Tavof",n=load("n",{});
+function count(){const v=n[mode]||0,m=modes[mode];$("tap").textContent=v;
+ $("info").textContent=mode=="Tasbeh"?`${Math.floor(v/m)} marta 33 talik tugadi`:v>=m?"7 marta to‘ldi":`7 dan ${v} tasi bajarildi. Har aylanishdan keyin bosing.`;
+ $("modes").innerHTML=Object.keys(modes).map(k=>`<button class="${k==mode?"on":""}" data-m="${k}">${k}</button>`).join("");save("n",n)}
+$("modes").onclick=e=>{if(e.target.dataset.m){mode=e.target.dataset.m;count()}};
+const step=d=>{let v=Math.max(0,(n[mode]||0)+d);if(mode!="Tasbeh")v=Math.min(7,v);n[mode]=v;navigator.vibrate&&navigator.vibrate(30);count()};
+$("tap").onclick=()=>step(1);$("undo").onclick=()=>step(-1);$("zero").onclick=()=>{n[mode]=0;count()};
+$("places").innerHTML=[["Masjidul Harom","Masjid al-Haram Makkah"],["Masjidi Nabaviy","Al-Masjid an-Nabawi Madinah"],["Qubo masjidi","Quba Mosque Madinah"],["Uhud tog‘i","Mount Uhud"],["Zul-Hulayfa miqoti","Miqat Dhul Hulayfah"],["Arofat","Mount Arafat"]].map(p=>`<div class="box">📍 <a target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(p[1])}">${p[0]}</a></div>`).join("");
+const items=["Pasport va viza","Chiptalar","Ehrom (erkaklar uchun)","Qulay shippak","Dori-darmonlar","Telefon quvvatlagichi va adapter","Hidsiz sovun","Kichik sumka","Qaychi (yukxonaga)"];
+let chk=load("chk",[]);
+const tally=()=>$("done").textContent=`${items.length} tadan ${chk.length} tasi tayyor`;
+$("list").innerHTML=items.map((t,i)=>`<label><input type="checkbox" value="${i}" ${chk.includes(i)?"checked":""}>${t}</label>`).join("");
+$("list").onchange=()=>{chk=[...document.querySelectorAll("#list :checked")].map(x=>+x.value);save("chk",chk);tally()};
+function route(){const id=$(location.hash.slice(1))?.tagName=="SECTION"?location.hash.slice(1):"asosiy";
+ document.querySelectorAll("section").forEach(s=>s.classList.toggle("on",s.id==id));
+ document.querySelectorAll("nav a").forEach(a=>a.classList.toggle("on",a.hash=="#"+id));scrollTo(0,0)}
+addEventListener("hashchange",route);render();count();tally();route();
+</script><script>if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js")</script></body></html>
